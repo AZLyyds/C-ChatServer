@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic -Wl,--dependency-file=CMakeFiles/server.dir/link.d CMakeFiles/server.dir/test_muduo.cpp.o -o /home/jwx/Linux/testmuduo/bin/server  -lmuduo_net -lmuduo_base -lpthread
