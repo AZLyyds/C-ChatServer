@@ -9,4 +9,4 @@ aux_source_directory(./redis REDIS_LIST)
 add_executable(ChatServer ${SRC_LIST} ${DB_LIST} ${MODEL_LIST} ${REDIS_LIST})
 
 # 制定可执行文件链接时所依赖的库文件
-target_link_libraries(ChatServer muduo_net muduo_base mysqlclient pthread)
+target_link_libraries(ChatServer muduo_net muduo_base mysqlclient pthread hiredis)
